@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f1e7">
+    <meta name="description" content="A personal, link-rich learning guide to computer science, from foundations to modern fields.">
+    <title>iDKiT — Computer Science, made navigable</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="iDKiT home">
+        <span class="brand-mark" aria-hidden="true">i</span>
+        <span>iDKiT</span>
+      </a>
+      <a class="header-section-link" href="#explore">Computer Science <span aria-hidden="true">⌄</span></a>
+      <a class="header-search" href="#topic-search"><span aria-hidden="true">⌕</span> Search or ask <kbd>/</kbd></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Toggle navigation</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#explore">Topics</a>
+        <a href="#glossary">Glossary</a>
+        <a class="nav-source" href="https://en.wikipedia.org/wiki/Outline_of_computer_science" target="_blank" rel="noreferrer">Source outline <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="docs-hero" id="overview">
+        <div class="hero-content">
+          <h1>iDKiT</h1>
+          <p>I don't know IT</p>
+        </div>
+        <label class="hero-search">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <span class="visually-hidden">Search computer science topics</span>
+          <input id="topic-search" type="search" placeholder="Search for anything..." autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+      </section>
+
+      <section class="all-docs" id="explore" aria-labelledby="all-docs-heading">
+        <h2 id="all-docs-heading">All docs</h2>
+        <div class="field-grid" id="topic-grid">
+          <article class="field-cell" id="mathematical-foundations">
+            <h3>Mathematical Foundations</h3>
+            <ul class="docs-list">
+              <li><a class="topic-link" data-search="discrete mathematics structures bits bytes" href="https://en.wikipedia.org/wiki/Discrete_mathematics" target="_blank" rel="noreferrer">Discrete mathematics</a><p class="topic-description">The study of discrete (non-continuous) structures. Because digital computers operate in discrete steps using bits and bytes, this is a core mathematical language for describing how computers work.</p></li>
+              <li><a class="topic-link" data-search="mathematical logic boolean proof if and or" href="https://en.wikipedia.org/wiki/Mathematical_logic" target="_blank" rel="noreferrer">Mathematical logic</a><p class="topic-description">Boolean logic and methods for modeling logical queries, including the uses and limits of formal proof. In IT, it underlies IF/AND/OR statements and CPU circuits.</p></li>
+              <li><a class="topic-link" data-search="graph theory graphs networks searching" href="https://en.wikipedia.org/wiki/Graph_theory" target="_blank" rel="noreferrer">Graph theory</a><p class="topic-description">Mathematical foundations for data structures and searching algorithms. A graph is a network of connected nodes, such as computers or people.</p></li>
+              <li><a class="topic-link" data-search="number theory integers cryptography" href="https://en.wikipedia.org/wiki/Number_theory" target="_blank" rel="noreferrer">Number theory</a><p class="topic-description">The theory of integers, used in modern cryptography and as a test domain in artificial intelligence.</p></li>
+              <li><a class="topic-link" data-search="coding theory error correction communication" href="https://en.wikipedia.org/wiki/Coding_theory" target="_blank" rel="noreferrer">Coding theory</a><p class="topic-description">Useful in networking, programming, and systems development. It helps ensure data is not corrupted when computers communicate over noisy channels.</p></li>
+              <li><a class="topic-link" data-search="game theory strategic decisions artificial intelligence cybernetics" href="https://en.wikipedia.org/wiki/Game_theory" target="_blank" rel="noreferrer">Game theory</a><p class="topic-description">Mathematical modeling of strategic decision-making, useful in artificial intelligence and cybernetics.</p></li>
+            </ul>
+          </article>
+          <article class="field-cell" id="algorithms-data-structures">
+            <h3>Algorithms and Data Structures</h3>
+            <ul class="docs-list">
+              <li><a class="topic-link" data-search="algorithms sequential parallel procedures" href="https://en.wikipedia.org/wiki/Algorithm" target="_blank" rel="noreferrer">Algorithms</a><p class="topic-description">Sequential and parallel procedures designed to solve specific mathematical or operational problems efficiently.</p></li>
+              <li><a class="topic-link" data-search="data structures organize information memory access updates" href="https://en.wikipedia.org/wiki/Data_structure" target="_blank" rel="noreferrer">Data structures</a><p class="topic-description">Methods for organizing, storing, and manipulating data in memory for efficient access and updates.</p></li>
+            </ul>
+            <div class="topic-group">
+              <ul class="docs-list">
+                <li><a class="topic-link" data-search="algorithm design divide conquer greedy dynamic programming" href="https://en.wikipedia.org/wiki/Algorithm_design" target="_blank" rel="noreferrer">Algorithm Design</a><p class="topic-description">Paradigms such as divide-and-conquer, greedy algorithms, and dynamic programming help construct efficient solutions.</p></li>
+                <li><a class="topic-link" data-search="analysis algorithms big o time space performance" href="https://en.wikipedia.org/wiki/Analysis_of_algorithms" target="_blank" rel="noreferrer">Analysis of Algorithms</a><p class="topic-description">Evaluating memory and time requirements, often with Big-O notation, to establish performance bounds.</p></li>
+                <li><a class="topic-link" data-search="combinatorial optimization shortest path finite choices" href="https://en.wikipedia.org/wiki/Combinatorial_optimization" target="_blank" rel="noreferrer">Combinatorial Optimization</a><p class="topic-description">Searching for optimal solutions within finite sets of possibilities, such as shortest-path routing.</p></li>
+              </ul>
+            </div>
+          </article>
+          <article class="field-cell" id="artificial-intelligence">
+            <h3>Artificial Intelligence</h3>
+            <ul class="docs-list">
+              <li><a class="topic-link" data-search="artificial intelligence autonomous behavior" href="https://en.wikipedia.org/wiki/Artificial_intelligence" target="_blank" rel="noreferrer">Artificial intelligence</a><p class="topic-description">The implementation and study of systems that exhibit autonomous intelligence or behavior.</p></li>
+              <li><a class="topic-link" data-search="automated reasoning prolog theorem proving" href="https://en.wikipedia.org/wiki/Automated_reasoning" target="_blank" rel="noreferrer">Automated reasoning</a><p class="topic-description">Solving engines can derive results from facts and rules; theorem provers aim to prove mathematical claims with programmer assistance.</p></li>
+              <li><a class="topic-link" data-search="computer vision 3d objects 2d images" href="https://en.wikipedia.org/wiki/Computer_vision" target="_blank" rel="noreferrer">Computer vision</a><p class="topic-description">Algorithms identify objects and extract useful understanding from images and video.</p></li>
+              <li><a class="topic-link" data-search="soft computing inexact solutions" href="https://en.wikipedia.org/wiki/Soft_computing" target="_blank" rel="noreferrer">Soft computing</a><p class="topic-description">The use of inexact solutions for problems that are otherwise extremely difficult.</p></li>
+              <li><a class="topic-link" data-search="machine learning statistical models historical data" href="https://en.wikipedia.org/wiki/Machine_learning" target="_blank" rel="noreferrer">Machine learning</a><p class="topic-description">Models learn and adapt from data, finding patterns and making predictions without every rule being explicitly programmed.</p></li>
+              <li><a class="topic-link" data-search="evolutionary computing biologically inspired algorithms" href="https://en.wikipedia.org/wiki/Evolutionary_computation" target="_blank" rel="noreferrer">Evolutionary computing</a><p class="topic-description">Algorithms inspired by biological evolution.</p></li>
+              <li><a class="topic-link" data-search="natural language processing nlp human language speech" href="https://en.wikipedia.org/wiki/Natural_language_processing" target="_blank" rel="noreferrer">Natural language processing</a><p class="topic-description">Systems analyze, understand, and generate human language, including text and speech.</p></li>
+              <li><a class="topic-link" data-search="robotics autonomous machines" href="https://en.wikipedia.org/wiki/Robotics" target="_blank" rel="noreferrer">Robotics</a><p class="topic-description">Algorithms control robots; the field combines software and mechanical engineering to create machines that navigate and interact with the physical world.</p></li>
+            </ul>
+          </article>
+          <article class="field-cell" id="networks-security">
+            <h3>Communication and Security</h3>
+            <ul class="docs-list">
+              <li><a class="topic-link" data-search="networking protocols tcp ip data routing transmission" href="https://en.wikipedia.org/wiki/Computer_network" target="_blank" rel="noreferrer">Networking</a><p class="topic-description">Protocols and architectures, such as the TCP/IP stack, enable reliable data routing and transmission across local and global networks.</p></li>
+              <li><a class="topic-link" data-search="computer networks connected devices routing packet switching" href="https://en.wikipedia.org/wiki/Computer_network" target="_blank" rel="noreferrer">Computer networks</a><p class="topic-description">The study of interconnected devices that exchange data, including protocol stacks, routing, packet switching, and transmission media.</p></li>
+              <li><a class="topic-link" data-search="cryptography encoding decoding https passwords signatures" href="https://en.wikipedia.org/wiki/Cryptography" target="_blank" rel="noreferrer">Cryptography</a><p class="topic-description">The mathematical practice of encoding and decoding data to protect it from adversaries; it supports secure web traffic, password hashing, and digital signatures.</p></li>
+              <li><a class="topic-link" data-search="computer security networks servers malware attacks breaches" href="https://en.wikipedia.org/wiki/Computer_security" target="_blank" rel="noreferrer">Computer security</a><p class="topic-description">Practical methods and defensive systems for protecting networks, servers, and software from unauthorized access, malware, and data breaches.</p></li>
+            </ul>
+            <div class="topic-group">
+              <ul class="docs-list">
+                <li><a class="topic-link" data-search="information theory data storage transmission compression" href="https://en.wikipedia.org/wiki/Information_theory" target="_blank" rel="noreferrer">Information Theory</a><p class="topic-description">The study of data storage capacity, transmission limits, and optimal data compression.</p></li>
+              </ul>
+            </div>
+          </article>
+          <article class="field-cell" id="computer-architecture">
+            <h3>Computer Architecture</h3>
+            <ul class="docs-list">
+              <li><a class="topic-link" data-search="computer architecture cpu memory bus system design" href="https://en.wikipedia.org/wiki/Computer_architecture" target="_blank" rel="noreferrer">Computer architecture</a><p class="topic-description">The design, organization, optimization, and verification of computer systems, especially CPUs, memory subsystems, and their connections.</p></li>
+              <li><a class="topic-link" data-search="operating systems hardware process scheduling storage isolation" href="https://en.wikipedia.org/wiki/Operating_system" target="_blank" rel="noreferrer">Operating systems</a><p class="topic-description">System software that manages hardware access, process scheduling, storage devices, and multi-user isolation.</p></li>
+            </ul>
+            <div class="topic-group">
+              <ul class="docs-list">
+                <li><a class="topic-link" data-search="processor design cpu microarchitecture pipelines instruction sets" href="https://en.wikipedia.org/wiki/Processor_design" target="_blank" rel="noreferrer">Processor Design</a><p class="topic-description">Hardware engineering of CPUs, including microarchitectures, pipelines, and instruction sets.</p></li>
+                <li><a class="topic-link" data-search="memory subsystems cache l1 l2 l3 ram virtual memory" href="https://en.wikipedia.org/wiki/Memory_hierarchy" target="_blank" rel="noreferrer">Memory Subsystems</a><p class="topic-description">Storage hierarchies spanning processor caches, main memory, and virtual memory.</p></li>
+                <li><a class="topic-link" data-search="digital logic circuit theory gates flip flops integrated circuits" href="https://en.wikipedia.org/wiki/Digital_electronics" target="_blank" rel="noreferrer">Digital Logic and Circuit Theory</a><p class="topic-description">The physical foundations of binary logic gates, flip-flops, and integrated circuits.</p></li>
+              </ul>
+            </div>
+          </article>
+          <article class="field-cell" id="computer-graphics">
+            <h3>Computer Graphics</h3>
+            <ul class="docs-list">
+              <li><a class="topic-link" data-search="computer graphics image generation visual spatial" href="https://en.wikipedia.org/wiki/Computer_graphics" target="_blank" rel="noreferrer">Computer graphics</a><p class="topic-description">Algorithms generate visual images and integrate or alter visual and spatial information sampled from the real world.</p></li>
+              <li><a class="topic-link" data-search="image processing filtering edges contrast" href="https://en.wikipedia.org/wiki/Digital_image_processing" target="_blank" rel="noreferrer">Image processing</a><p class="topic-description">Computation extracts information from images and can enhance contrast, detect edges, remove noise, or apply filters.</p></li>
+              <li><a class="topic-link" data-search="information visualization dashboards abstract data" href="https://en.wikipedia.org/wiki/Information_visualization" target="_blank" rel="noreferrer">Information visualization</a><p class="topic-description">Visual representations make abstract data easier to explore and understand, from dashboards to graphs and maps.</p></li>
+            </ul>
+            <div class="topic-group">
+              <ul class="docs-list">
+                <li><a class="topic-link" data-search="rendering ray tracing light shading optics" href="https://en.wikipedia.org/wiki/Rendering_(computer_graphics)" target="_blank" rel="noreferrer">Rendering &amp; Ray Tracing</a><p class="topic-description">Algorithms calculate light behavior, shading, and optics to display 3D models on 2D screens.</p></li>
+                <li><a class="topic-link" data-search="geometric modeling 3d shapes curves meshes" href="https://en.wikipedia.org/wiki/Geometric_modeling" target="_blank" rel="noreferrer">Geometric Modeling</a><p class="topic-description">Mathematical techniques construct and represent complex 3D shapes, curves, and meshes.</p></li>
+                <li><a class="topic-link" data-search="animation simulation movement particles fluids" href="https://en.wikipedia.org/wiki/Computer_animation" target="_blank" rel="noreferrer">Animation &amp; Simulation</a><p class="topic-description">Computational models simulate physical movement, particle dynamics, fluids, and kinematics.</p></li>
+                <li><a class="topic-link" data-search="gpu programming accelerated parallel graphics pipelines" href="https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units" target="_blank" rel="noreferrer">GPU Programming</a><p class="topic-description">Specialized hardware-accelerated code is optimized for massively parallel graphics pipelines.</p></li>
+              </ul>
+            </div>
+          </article>
+          <article class="field-cell" id="concurrent-systems">
+            <h3>Concurrent, Parallel, and Distributed Systems</h3>
+            <ul class="docs-list">
+              <li><a class="topic-link" data-search="concurrency overlapping tasks shared resources locks deadlocks" href="https://en.wikipedia.org/wiki/Concurrency_(computer_science)" target="_blank" rel="noreferrer">Concurrency (Computer Science)</a><p class="topic-description">Software handles multiple tasks over overlapping time periods, managing shared resources and preventing deadlocks.</p></li>
+              <li><a class="topic-link" data-search="parallel computing processors cpu cores simultaneous" href="https://en.wikipedia.org/wiki/Parallel_computing" target="_blank" rel="noreferrer">Parallel computing</a><p class="topic-description">A computation is split across multiple processors or CPU cores so parts can execute simultaneously.</p></li>
+              <li><a class="topic-link" data-search="distributed computing network resilient independent computers" href="https://en.wikipedia.org/wiki/Distributed_computing" target="_blank" rel="noreferrer">Distributed computing</a><p class="topic-description">Independent computers communicate over a network to achieve a common goal and can appear as one resilient system.</p></li>
+            </ul>
+            <div class="topic-group">
+              <ul class="docs-list">
+                <li><a class="topic-link" data-search="fault tolerance consensus paxos raft distributed systems" href="https://en.wikipedia.org/wiki/Fault_tolerance" target="_blank" rel="noreferrer">Fault Tolerance &amp; Consensus</a><p class="topic-description">Protocols such as Paxos or Raft help preserve system integrity when network links or individual nodes fail.</p></li>
+              </ul>
+            </div>
+          </article>
+          <article class="field-cell" id="databases">
+            <h3>Databases</h3>
+            <ul class="docs-list">
+              <li><a class="topic-link" data-search="relational databases tables sql algebra acid" href="https://en.wikipedia.org/wiki/Relational_database" target="_blank" rel="noreferrer">Relational databases</a><p class="topic-description">Systems organize data in structured tables with predefined relationships. Relational algebra and SQL help manage data and enforce ACID properties.</p></li>
+              <li><a class="topic-link" data-search="structured storage non-relational nosql key value document horizontal scaling" href="https://en.wikipedia.org/wiki/NoSQL" target="_blank" rel="noreferrer">Structured Storage (Non-relational / NoSQL databases)</a><p class="topic-description">Flexible storage paradigms support unstructured data, horizontal scaling, and key-value or document models.</p></li>
+              <li><a class="topic-link" data-search="data mining patterns anomalies correlations datasets" href="https://en.wikipedia.org/wiki/Data_mining" target="_blank" rel="noreferrer">Data mining</a><p class="topic-description">Computational discovery of hidden patterns, anomalies, and correlations in large datasets.</p></li>
+            </ul>
+            <div class="topic-group">
+              <ul class="docs-list">
+                <li><a class="topic-link" data-search="information retrieval search documents text metadata" href="https://en.wikipedia.org/wiki/Information_retrieval" target="_blank" rel="noreferrer">Information Retrieval</a><p class="topic-description">Searching documents, text, or metadata in large collections; it underpins search engines and document databases.</p></li>
+                <li><a class="topic-link" data-search="query optimization execution plans database" href="https://en.wikipedia.org/wiki/Query_optimization" target="_blank" rel="noreferrer">Query Optimization</a><p class="topic-description">Database techniques evaluate execution plans and run queries efficiently.</p></li>
+                <li><a class="topic-link" data-search="transaction management acid integrity operations" href="https://en.wikipedia.org/wiki/Database_transaction" target="_blank" rel="noreferrer">Transaction Management</a><p class="topic-description">Mechanisms preserve data integrity across operations while adhering to ACID properties.</p></li>
+              </ul>
+            </div>
+          </article>
+          <article class="field-cell" id="languages-compilers">
+            <h3>Programming Languages and Compilers</h3>
+            <ul class="docs-list">
+              <li><a class="topic-link" data-search="compiler theory lexical analysis parsing optimization machine code" href="https://en.wikipedia.org/wiki/Compiler" target="_blank" rel="noreferrer">Compiler theory</a><p class="topic-description">The study of translating source code into executable code through lexical analysis, parsing, and optimization.</p></li>
+              <li><a class="topic-link" data-search="programming language pragmatics taxonomy strengths weaknesses paradigms" href="https://en.wikipedia.org/wiki/Programming_language#Language_pragmatics" target="_blank" rel="noreferrer">Programming language pragmatics</a><p class="topic-description">A way to compare programming languages, their strengths and weaknesses, and paradigms such as object-oriented programming.</p></li>
+              <li><a class="topic-link" data-search="programming languages programming language theory formal syntax paradigms" href="https://en.wikipedia.org/wiki/Programming_language_theory" target="_blank" rel="noreferrer">Programming languages and programming language theory</a><p class="topic-description">The design and study of formal languages for instructing computers, including how syntax, rules, and paradigms shape problem-solving.</p></li>
+              <li><a class="topic-link" data-search="formal semantics meaning execution correctness" href="https://en.wikipedia.org/wiki/Formal_semantics_(computer_science)" target="_blank" rel="noreferrer">Formal semantics</a><p class="topic-description">A rigorous mathematical definition of what a program means and how it behaves when executed, used to reason about correctness.</p></li>
+              <li><a class="topic-link" data-search="type theory type systems integers strings program safety" href="https://en.wikipedia.org/wiki/Type_theory" target="_blank" rel="noreferrer">Type theory</a><p class="topic-description">The mathematical study of type systems, which describe how kinds of data interact and help catch errors before a program runs.</p></li>
+            </ul>
+          </article>
+          <article class="field-cell" id="scientific-computing">
+            <h3>Scientific Computing</h3>
+            <ul class="docs-list">
+              <li><a class="topic-link" data-search="computational science mathematical models quantitative analysis" href="https://en.wikipedia.org/wiki/Computational_science" target="_blank" rel="noreferrer">Computational science</a><p class="topic-description">Constructing mathematical models and quantitative analysis techniques, then using computers to solve scientific problems.</p></li>
+              <li><a class="topic-link" data-search="numerical analysis approximation roots integration differential equations" href="https://en.wikipedia.org/wiki/Numerical_analysis" target="_blank" rel="noreferrer">Numerical analysis</a><p class="topic-description">Approximate numerical solutions to mathematical problems such as root-finding, integration, and differential equations.</p></li>
+              <li><a class="topic-link" data-search="symbolic computation computer algebra expressions" href="https://en.wikipedia.org/wiki/Symbolic_computation" target="_blank" rel="noreferrer">Symbolic computation</a><p class="topic-description">Manipulating and solving expressions in symbolic form, also known as computer algebra.</p></li>
+              <li><a class="topic-link" data-search="computational physics numerical simulations" href="https://en.wikipedia.org/wiki/Computational_physics" target="_blank" rel="noreferrer">Computational physics</a><p class="topic-description">Numerical simulations of complex systems that do not have simple analytic solutions.</p></li>
+              <li><a class="topic-link" data-search="computational chemistry modeling theoretical chemistry structures properties" href="https://en.wikipedia.org/wiki/Computational_chemistry" target="_blank" rel="noreferrer">Computational chemistry</a><p class="topic-description">Computational modeling of theoretical chemistry to determine structures and properties.</p></li>
+              <li><a class="topic-link" data-search="bioinformatics computational biology protein folding" href="https://en.wikipedia.org/wiki/Bioinformatics" target="_blank" rel="noreferrer">Bioinformatics and computational biology</a><p class="topic-description">Computer science methods maintain, analyze, and store biological data and help solve problems such as protein folding and function prediction.</p></li>
+              <li><a class="topic-link" data-search="computational neuroscience neurophysiology" href="https://en.wikipedia.org/wiki/Computational_neuroscience" target="_blank" rel="noreferrer">Computational neuroscience</a><p class="topic-description">Computational modeling of neurophysiology.</p></li>
+              <li><a class="topic-link" data-search="computational linguistics language" href="https://en.wikipedia.org/wiki/Computational_linguistics" target="_blank" rel="noreferrer">Computational linguistics</a><p class="topic-description">The use of computational methods to study and process human language.</p></li>
+              <li><a class="topic-link" data-search="computational logic reason about computation" href="https://en.wikipedia.org/wiki/Computational_logic" target="_blank" rel="noreferrer">Computational logic</a><p class="topic-description">The use of logic to perform or reason about computation.</p></li>
+              <li><a class="topic-link" data-search="computational engineering algorithms" href="https://en.wikipedia.org/wiki/Computational_engineering" target="_blank" rel="noreferrer">Computational engineering</a><p class="topic-description">A field of algorithmic training.</p></li>
+            </ul>
+          </article>
+          <article class="field-cell" id="software-engineering">
+            <h3>Software Engineering</h3>
+            <ul class="docs-list">
+              <li><a class="topic-link" data-search="formal methods mathematical software design verify" href="https://en.wikipedia.org/wiki/Formal_methods" target="_blank" rel="noreferrer">Formal methods</a><p class="topic-description">Mathematical approaches describe, reason about, specify, and verify software and hardware designs.</p></li>
+              <li><a class="topic-link" data-search="software engineering designing developing testing" href="https://en.wikipedia.org/wiki/Software_engineering" target="_blank" rel="noreferrer">Software engineering</a><p class="topic-description">Principles and practices for designing, developing, and testing programs using sound engineering methods.</p></li>
+              <li><a class="topic-link" data-search="algorithm design solve real tasks" href="https://en.wikipedia.org/wiki/Algorithm_design" target="_blank" rel="noreferrer">Algorithm design</a><p class="topic-description">Using algorithm theory to creatively design solutions to real tasks.</p></li>
+              <li><a class="topic-link" data-search="computer programming programming language algorithms" href="https://en.wikipedia.org/wiki/Computer_programming" target="_blank" rel="noreferrer">Computer programming</a><p class="topic-description">The practice of using a programming language to implement algorithms.</p></li>
+              <li><a class="topic-link" data-search="human computer interaction hci interfaces" href="https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction" target="_blank" rel="noreferrer">Human–computer interaction (HCI)</a><p class="topic-description">The study and design of computer interfaces that people use.</p></li>
+              <li><a class="topic-link" data-search="reverse engineering existing software" href="https://en.wikipedia.org/wiki/Reverse_engineering" target="_blank" rel="noreferrer">Reverse engineering</a><p class="topic-description">Applying systematic investigation to understand existing software.</p></li>
+            </ul>
+            <div class="topic-group">
+              <ul class="docs-list">
+                <li><a class="topic-link" data-search="requirements engineering constraints goals" href="https://en.wikipedia.org/wiki/Requirements_engineering" target="_blank" rel="noreferrer">Requirements Engineering</a><p class="topic-description">Defining, documenting, and maintaining the technical constraints and goals a software system must meet.</p></li>
+                <li><a class="topic-link" data-search="software design architecture interfaces database models" href="https://en.wikipedia.org/wiki/Software_design" target="_blank" rel="noreferrer">Software Design</a><p class="topic-description">Planning a system's architecture, components, interfaces, data models, and design patterns.</p></li>
+                <li><a class="topic-link" data-search="software testing bugs unit integration stress" href="https://en.wikipedia.org/wiki/Software_testing" target="_blank" rel="noreferrer">Software Testing</a><p class="topic-description">Executing software to find defects, from individual units through integrated systems.</p></li>
+                <li><a class="topic-link" data-search="software development lifecycle agile scrum waterfall" href="https://en.wikipedia.org/wiki/Systems_development_life_cycle" target="_blank" rel="noreferrer">Software Development Lifecycles</a><p class="topic-description">Systematic processes such as Agile, Scrum, or Waterfall for planning, building, and maintaining software.</p></li>
+                <li><a class="topic-link" data-search="software architecture design patterns codebases" href="https://en.wikipedia.org/wiki/Software_architecture" target="_blank" rel="noreferrer">Software Architecture &amp; Design Patterns</a><p class="topic-description">Reusable structural approaches help keep complex codebases scalable and maintainable.</p></li>
+                <li><a class="topic-link" data-search="verification testing quality assurance automated proofs" href="https://en.wikipedia.org/wiki/Software_verification" target="_blank" rel="noreferrer">Verification and Testing</a><p class="topic-description">Quality-assurance methods, automated tests, and formal proofs help establish software correctness.</p></li>
+              </ul>
+            </div>
+          </article>
+          <article class="field-cell" id="theory-of-computation">
+            <h3>Theory of Computation</h3>
+            <ul class="docs-list">
+              <li><a class="topic-link" data-search="automata theory machines grammars state models" href="https://en.wikipedia.org/wiki/Automata_theory" target="_blank" rel="noreferrer">Automata theory</a><p class="topic-description">The study of abstract mathematical machines, formal grammars, and step-by-step state models.</p></li>
+              <li><a class="topic-link" data-search="computability theory decidability unsolvable problems" href="https://en.wikipedia.org/wiki/Computability_theory" target="_blank" rel="noreferrer">Computability theory</a><p class="topic-description">The analysis of which problems can and cannot be solved by computers, including the limits of decidability.</p></li>
+              <li><a class="topic-link" data-search="computational complexity theory p np resources" href="https://en.wikipedia.org/wiki/Computational_complexity_theory" target="_blank" rel="noreferrer">Computational complexity theory</a><p class="topic-description">Classifies computable problems by the resources they require, such as time and memory.</p></li>
+              <li><a class="topic-link" data-search="quantum computing theory quantum mechanics superposition" href="https://en.wikipedia.org/wiki/Quantum_computing" target="_blank" rel="noreferrer">Quantum computing theory</a><p class="topic-description">Theoretical models of computation that use principles of quantum mechanics, such as superposition.</p></li>
+            </ul>
+          </article>
+          <article class="field-cell" id="glossary">
+            <h3>Glossary</h3>
+            <ul class="docs-list glossary-topics">
+              <li><a class="topic-link" data-search="algorithm steps procedure" href="https://en.wikipedia.org/wiki/Algorithm" target="_blank" rel="noreferrer">Algorithm</a><p class="topic-description">A defined sequence of steps for solving a problem.</p></li>
+              <li><a class="topic-link" data-search="data structure organize data" href="https://en.wikipedia.org/wiki/Data_structure" target="_blank" rel="noreferrer">Data structure</a><p class="topic-description">A way to organize data for efficient access or updates.</p></li>
+              <li><a class="topic-link" data-search="computability problems solved algorithm" href="https://en.wikipedia.org/wiki/Computability_theory" target="_blank" rel="noreferrer">Computability</a><p class="topic-description">The study of which problems can be solved by an algorithm.</p></li>
+              <li><a class="topic-link" data-search="complexity time memory resources" href="https://en.wikipedia.org/wiki/Computational_complexity_theory" target="_blank" rel="noreferrer">Complexity</a><p class="topic-description">The resources a computation needs as a problem grows.</p></li>
+              <li><a class="topic-link" data-search="compiler translate program" href="https://en.wikipedia.org/wiki/Compiler" target="_blank" rel="noreferrer">Compiler</a><p class="topic-description">A program that translates code into another representation.</p></li>
+              <li><a class="topic-link" data-search="operating system manages hardware" href="https://en.wikipedia.org/wiki/Operating_system" target="_blank" rel="noreferrer">Operating system</a><p class="topic-description">System software that manages hardware and supports programs.</p></li>
+            </ul>
+          </article>
+        </div>
+        <p class="search-empty" id="search-empty" hidden>No matching topics. Try another search.</p>
+        <p class="search-status visually-hidden" id="search-status" aria-live="polite"></p>
+      </section>
+
+        <footer class="site-footer">
+          <a class="footer-brand" href="#top">iDKiT<span>.</span></a>
+          <p>Keep asking questions. Keep following links.</p>
+          <p class="ai-disclaimer"><strong>AI-use disclaimer</strong> — This learning site was prepared with assistance from an AI assistant using Copilot SDK in VS Code. Content may be incomplete or inaccurate; verify important details with the linked sources.</p>
+          <a class="back-top" href="#top">Back to top ↑</a>
+        </footer>
+      </main>
+  </body>
+</html>
