@@ -1,21 +1,29 @@
-# iDKiT
+# iDK
 
-**I Don't Know Information Technology** is a static, personal learning guide for exploring computer science subfields and their essential topics.
+**iDK — I don't know** is a small family of static, personal learning docs. Each doc organizes a field into a searchable table of subfield cells with linked topics and short hover/focus definitions.
 
-The site organizes curriculum topics into a searchable subfield table. Topic links open further reading, and hovering or focusing a topic reveals its short definition. The learning content is based on the provided curriculum and the [Outline of computer science](https://en.wikipedia.org/wiki/Outline_of_computer_science).
+## Docs
+
+- [`index.html`](index.html) — the main page; its cells link to each doc.
+- [`iDKiT.html`](iDKiT.html) — **I Don't Know Information Technology**: computer science subfields and essential topics, based on the [Outline of computer science](https://en.wikipedia.org/wiki/Outline_of_computer_science).
+- [`iDKM.html`](iDKM.html) — **I Don't Know Mathematics**: mathematics and logic, from arithmetic and algebra to calculus, probability, and proof, based on Wikipedia's [Outline of mathematics](https://en.wikipedia.org/wiki/Outline_of_mathematics) and the [outlines of mathematics and logic](https://en.wikipedia.org/wiki/Category:Outlines_of_mathematics_and_logic).
+- [`iDKmL.html`](iDKmL.html) — **I Don't Know Mathematics and Logic**: a doc that follows all 45 pages of Wikipedia's [Outlines of mathematics and logic](https://en.wikipedia.org/wiki/Category:Outlines_of_mathematics_and_logic) category, grouped by subject (algebra, geometry, topology, analysis, discrete mathematics, logic, probability).
 
 ## Features
 
 - Responsive, GitHub Docs-inspired layout with a warm beige and red, orange, and yellow palette.
 - Subfield cells with linked topics and short hover/focus definitions.
-- Search across topic names and definitions.
+- Search across topic names and definitions on every page.
 - Glossary included in the subfield table.
 - AI-use disclaimer in the footer.
 
 ## Project files
 
-- `index.html` — page structure and learning content.
-- `styles.css` — layout, colors, responsive behavior, and hover definitions.
-- `script.js` — topic search and mobile navigation.
+- `index.html` — main page linking to the docs.
+- `iDKiT.html` — information technology doc.
+- `iDKM.html` — mathematics doc.
+- `iDKmL.html` — mathematics and logic doc, built from the Wikipedia outline category.
+- `styles.css` — layout, colors, responsive behavior, and hover definitions (shared).
+- `script.js` — topic search and mobile navigation (shared).
 
 The site has no build step, backend, or package dependencies.

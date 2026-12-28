@@ -62,3 +62,28 @@ document.addEventListener("keydown", (event) => {
     topicSearch.blur();
   }
 });
+const contactForm = document.querySelector(".contact-form");
+
+contactForm?.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const submitBtn = contactForm.querySelector("button[type='submit']");
+  const nameInput = contactForm.querySelector("#name");
+  const senderName = nameInput?.value.trim() || "there";
+
+  if (submitBtn) {
+    const originalText = submitBtn.textContent;
+    submitBtn.textContent = `Thanks, ${senderName}! Message received.`;
+    submitBtn.disabled = true;
+
+    setTimeout(() => {
+      contactForm.reset();
+      submitBtn.textContent = originalText;
+      submitBtn.disabled = false;
+    }, 3500);
+  }
+});
+
+console.log(
+  "%c HI THERE! %c Thanks for inspecting the code. Built from scratch with semantic HTML, CSS, and vanilla JS.",
+);
