@@ -68,7 +68,7 @@ main { min-width: 0; }
   position: absolute;
   z-index: 15;
   top: auto;
-  bottom: calc(100% + 5px);
+  bottom: 100%;
   left: 0;
   display: block;
   width: min(320px, calc(100vw - 48px));
@@ -79,6 +79,9 @@ main { min-width: 0; }
   background: var(--paper-light);
   color: #514d45;
   border: 1px solid #c9c0b1;
+  /* transparent bottom border bridges the gap so the pointer can move into the popup and scroll it */
+  border-bottom: 8px solid transparent;
+  background-clip: padding-box;
   border-radius: 4px;
   box-shadow: 0 5px 16px rgba(30, 29, 26, .18);
   font-size: 12px;
