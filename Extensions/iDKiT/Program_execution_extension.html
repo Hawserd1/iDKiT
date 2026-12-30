@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f1e7">
+    <meta name="description" content="iDKiT extension e1: Program execution, a navigation cell of related topics.">
+    <title>Program execution (extension) — iDKiT</title>
+    <script src="../../theme.js"></script>
+    <link rel="stylesheet" href="../../styles.css">
+    <script src="../../script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header" id="top">
+      <a class="brand" href="../../iDKiT.html" aria-label="iDKiT home">iDKiT</a>
+      <label class="language-picker">
+        <span class="visually-hidden">Search language</span>
+        <input id="site-language" type="search" list="available-languages" placeholder="Language…" aria-label="Search and select a language" autocomplete="off" value="English">
+        <datalist id="available-languages">
+          <option value="Afrikaans"></option>
+          <option value="Albanian"></option>
+          <option value="Amharic"></option>
+          <option value="Arabic"></option>
+          <option value="Armenian"></option>
+          <option value="Assamese"></option>
+          <option value="Aymara"></option>
+          <option value="Azerbaijani"></option>
+          <option value="Bambara"></option>
+          <option value="Basque"></option>
+          <option value="Belarusian"></option>
+          <option value="Bengali"></option>
+          <option value="Bhojpuri"></option>
+          <option value="Bosnian"></option>
+          <option value="Bulgarian"></option>
+          <option value="Catalan"></option>
+          <option value="Cebuano"></option>
+          <option value="Chichewa"></option>
+          <option value="Chinese (Simplified)"></option>
+          <option value="Chinese (Traditional)"></option>
+          <option value="Corsican"></option>
+          <option value="Croatian"></option>
+          <option value="Czech"></option>
+          <option value="Danish"></option>
+          <option value="Dhivehi"></option>
+          <option value="Dogri"></option>
+          <option value="Dutch"></option>
+          <option value="English"></option>
+          <option value="Esperanto"></option>
+          <option value="Estonian"></option>
+          <option value="Ewe"></option>
+          <option value="Filipino"></option>
+          <option value="Finnish"></option>
+          <option value="French"></option>
+          <option value="Frisian"></option>
+          <option value="Galician"></option>
+          <option value="Georgian"></option>
+          <option value="German"></option>
+          <option value="Greek"></option>
+          <option value="Guarani"></option>
+          <option value="Gujarati"></option>
+          <option value="Haitian Creole"></option>
+          <option value="Hausa"></option>
+          <option value="Hawaiian"></option>
+          <option value="Hebrew"></option>
+          <option value="Hindi"></option>
+          <option value="Hmong"></option>
+          <option value="Hungarian"></option>
+          <option value="Icelandic"></option>
+          <option value="Igbo"></option>
+          <option value="Ilocano"></option>
+          <option value="Indonesian"></option>
+          <option value="Irish"></option>
+          <option value="Italian"></option>
+          <option value="Japanese"></option>
+          <option value="Javanese"></option>
+          <option value="Kannada"></option>
+          <option value="Kazakh"></option>
+          <option value="Khmer"></option>
+          <option value="Kinyarwanda"></option>
+          <option value="Konkani"></option>
+          <option value="Korean"></option>
+          <option value="Krio"></option>
+          <option value="Kurdish (Kurmanji)"></option>
+          <option value="Kurdish (Sorani)"></option>
+          <option value="Kyrgyz"></option>
+          <option value="Lao"></option>
+          <option value="Latin"></option>
+          <option value="Latvian"></option>
+          <option value="Lingala"></option>
+          <option value="Lithuanian"></option>
+          <option value="Luganda"></option>
+          <option value="Luxembourgish"></option>
+          <option value="Macedonian"></option>
+          <option value="Maithili"></option>
+          <option value="Malagasy"></option>
+          <option value="Malay"></option>
+          <option value="Malayalam"></option>
+          <option value="Maltese"></option>
+          <option value="Maori"></option>
+          <option value="Marathi"></option>
+          <option value="Meiteilon (Manipuri)"></option>
+          <option value="Mizo"></option>
+          <option value="Mongolian"></option>
+          <option value="Myanmar (Burmese)"></option>
+          <option value="Nepali"></option>
+          <option value="Norwegian"></option>
+          <option value="Odia (Oriya)"></option>
+          <option value="Oromo"></option>
+          <option value="Pashto"></option>
+          <option value="Persian"></option>
+          <option value="Polish"></option>
+          <option value="Portuguese"></option>
+          <option value="Punjabi"></option>
+          <option value="Quechua"></option>
+          <option value="Romanian"></option>
+          <option value="Russian"></option>
+          <option value="Samoan"></option>
+          <option value="Sanskrit"></option>
+          <option value="Scots Gaelic"></option>
+          <option value="Sepedi"></option>
+          <option value="Serbian"></option>
+          <option value="Sesotho"></option>
+          <option value="Shona"></option>
+          <option value="Sindhi"></option>
+          <option value="Sinhala"></option>
+          <option value="Slovak"></option>
+          <option value="Slovenian"></option>
+          <option value="Somali"></option>
+          <option value="Spanish"></option>
+          <option value="Sundanese"></option>
+          <option value="Swahili"></option>
+          <option value="Swedish"></option>
+          <option value="Tajik"></option>
+          <option value="Tamil"></option>
+          <option value="Tatar"></option>
+          <option value="Telugu"></option>
+          <option value="Thai"></option>
+          <option value="Tigrinya"></option>
+          <option value="Tsonga"></option>
+          <option value="Turkish"></option>
+          <option value="Turkmen"></option>
+          <option value="Twi"></option>
+          <option value="Ukrainian"></option>
+          <option value="Urdu"></option>
+          <option value="Uyghur"></option>
+          <option value="Uzbek"></option>
+          <option value="Vietnamese"></option>
+          <option value="Welsh"></option>
+          <option value="Xhosa"></option>
+          <option value="Yiddish"></option>
+          <option value="Yoruba"></option>
+          <option value="Zulu"></option>
+        </datalist>
+      </label>
+      <a class="header-search" href="#topic-search"><span aria-hidden="true">⌕</span> Search or ask <kbd>/</kbd></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Toggle navigation</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="../../index.html">All docs</a>
+        <a href="../../iDKiT.html">iDKiT</a>
+        <a class="nav-source" href="https://en.wikipedia.org/wiki/Execution_(computing)" target="_blank" rel="noreferrer">Source <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="docs-hero" id="overview">
+        <div class="hero-content">
+          <h1>Program execution</h1>
+          <p>iDKiT extension e<sub>1</sub> · from code to a running program</p>
+        </div>
+        <label class="hero-search">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <span class="visually-hidden">Search this extension</span>
+          <input id="topic-search" type="search" placeholder="Search for anything..." autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+      </section>
+
+      <section class="all-docs" id="explore" aria-labelledby="all-docs-heading">
+        <h2 id="all-docs-heading">All docs</h2>
+        <p class="crumbs">Extension e<sub>1</sub> of: <a href="../../iDKiT.html#computer-architecture">Computer Architecture</a> · <a href="../../iDKiT.html#concurrent-systems">Concurrent, Parallel, and Distributed Systems</a></p>
+        <div class="field-grid ext-grid" id="topic-grid">
+          <article class="field-cell ext-cell" id="e1">
+            <h3>Program execution</h3>
+            <div class="nav-group" data-search="general concepts code   translation (compiler   compile time   optimizing compiler)   linking   execution (runtime system   executable   interpreter   virtual machine)   intermediate representation (ir)">
+              <h4>General concepts</h4>
+              <p><a href="https://en.wikipedia.org/wiki/Code" target="_blank" rel="noreferrer">Code</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Translator_(computing)" target="_blank" rel="noreferrer">Translation</a> (<a href="https://en.wikipedia.org/wiki/Compiler" target="_blank" rel="noreferrer">Compiler</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Compile_time" target="_blank" rel="noreferrer">Compile time</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Optimizing_compiler" target="_blank" rel="noreferrer">Optimizing compiler</a>)&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Linker_(computing)" target="_blank" rel="noreferrer">Linking</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Execution_(computing)" target="_blank" rel="noreferrer">Execution</a> (<a href="https://en.wikipedia.org/wiki/Runtime_system" target="_blank" rel="noreferrer">Runtime system</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Executable" target="_blank" rel="noreferrer">Executable</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Interpreter_(computing)" target="_blank" rel="noreferrer">Interpreter</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Virtual_machine" target="_blank" rel="noreferrer">Virtual machine</a>)&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Intermediate_representation" target="_blank" rel="noreferrer">Intermediate representation</a> (IR)</p>
+            </div>
+            <div class="nav-group" data-search="types of code source code   object code   bytecode   machine code   microcode">
+              <h4>Types of code</h4>
+              <p><a href="https://en.wikipedia.org/wiki/Source_code" target="_blank" rel="noreferrer">Source code</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Object_code" target="_blank" rel="noreferrer">Object code</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Bytecode" target="_blank" rel="noreferrer">Bytecode</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Machine_code" target="_blank" rel="noreferrer">Machine code</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Microcode" target="_blank" rel="noreferrer">Microcode</a></p>
+            </div>
+            <div class="nav-group" data-search="compilation strategies ahead-of-time (aot)   just-in-time (jit) (tracing just-in-time   compile and go system)   precompilation   transcompilation   recompilation   meta-tracing">
+              <h4>Compilation strategies</h4>
+              <p><a href="https://en.wikipedia.org/wiki/Ahead-of-time_compilation" target="_blank" rel="noreferrer">Ahead-of-time</a> (AOT)&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Just-in-time_compilation" target="_blank" rel="noreferrer">Just-in-time</a> (JIT) (<a href="https://en.wikipedia.org/wiki/Tracing_just-in-time_compilation" target="_blank" rel="noreferrer">Tracing just-in-time</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Compile_and_go_system" target="_blank" rel="noreferrer">Compile and go system</a>)&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Precompilation" target="_blank" rel="noreferrer">Precompilation</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Source-to-source_compiler" target="_blank" rel="noreferrer">Transcompilation</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Dynamic_recompilation" target="_blank" rel="noreferrer">Recompilation</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Meta-tracing" target="_blank" rel="noreferrer">Meta-tracing</a></p>
+            </div>
+            <div class="nav-group" data-search="notable runtimes android runtime (art)   beam (erlang)   common language runtime (clr) and mono   cpython and pypy   crt0 (c target-specific initializer)   java virtual machine (jvm)   luajit   objective-c and swift&#x27;s   v8 and node.js   zend engine (php)">
+              <h4>Notable runtimes</h4>
+              <p><a href="https://en.wikipedia.org/wiki/Android_Runtime" target="_blank" rel="noreferrer">Android Runtime</a> (ART)&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/BEAM_(Erlang_virtual_machine)" target="_blank" rel="noreferrer">BEAM</a> (Erlang)&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Common_Language_Runtime" target="_blank" rel="noreferrer">Common Language Runtime</a> (CLR) and <a href="https://en.wikipedia.org/wiki/Mono_(software)#Code_Execution_Engine" target="_blank" rel="noreferrer">Mono</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/CPython" target="_blank" rel="noreferrer">CPython</a> and <a href="https://en.wikipedia.org/wiki/PyPy" target="_blank" rel="noreferrer">PyPy</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Crt0" target="_blank" rel="noreferrer">crt0</a> (C target-specific initializer)&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Java_virtual_machine" target="_blank" rel="noreferrer">Java virtual machine</a> (JVM)&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/LuaJIT" target="_blank" rel="noreferrer">LuaJIT</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Objective-C" target="_blank" rel="noreferrer">Objective-C</a> and <a href="https://en.wikipedia.org/wiki/Swift_(programming_language)" target="_blank" rel="noreferrer">Swift</a>&#x27;s&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/V8_(JavaScript_engine)" target="_blank" rel="noreferrer">V8</a> and <a href="https://en.wikipedia.org/wiki/Node.js" target="_blank" rel="noreferrer">Node.js</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Zend_Engine" target="_blank" rel="noreferrer">Zend Engine</a> (PHP)</p>
+            </div>
+            <div class="nav-group" data-search="notable compilers and toolchains gnu compiler collection (gcc)   llvm and clang   msvc   glasgow haskell compiler (ghc)">
+              <h4>Notable compilers and toolchains</h4>
+              <p><a href="https://en.wikipedia.org/wiki/GNU_Compiler_Collection" target="_blank" rel="noreferrer">GNU Compiler Collection</a> (GCC)&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/LLVM" target="_blank" rel="noreferrer">LLVM</a> and <a href="https://en.wikipedia.org/wiki/Clang" target="_blank" rel="noreferrer">Clang</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Microsoft_Visual_C++" target="_blank" rel="noreferrer">MSVC</a>&nbsp;<span class="dot">·</span> <a href="https://en.wikipedia.org/wiki/Glasgow_Haskell_Compiler" target="_blank" rel="noreferrer">Glasgow Haskell Compiler</a> (GHC)</p>
+            </div>
+          </article>
+        </div>
+        <p class="search-empty" id="search-empty" hidden>No matching topics. Try another search.</p>
+        <p class="search-status visually-hidden" id="search-status" aria-live="polite"></p>
+      </section>
+
+      <footer class="site-footer">
+        <a class="footer-brand" href="../../iDKiT.html">iDKiT</a>
+        <p>Keep asking questions. Keep following links.</p>
+        <p class="ai-disclaimer"><strong>AI-use disclaimer</strong> — This learning site was prepared with assistance from an AI assistant using Copilot SDK in VS Code. Content may be incomplete or inaccurate; verify important details with the linked sources.</p>
+        <a class="back-top" href="#top">Back to top ↑</a>
+      </footer>
+    </main>
+  </body>
+</html>

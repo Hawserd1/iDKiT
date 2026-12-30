@@ -23,6 +23,8 @@
 - `iDKiT.html` — information technology doc.
 - `iDKM.html` — mathematics doc.
 - `iDKmL.html` — mathematics and logic doc, built from the Wikipedia outline category.
+- `Extensions/iDKiT/` — extension pages (e₁ to e₉; there is no e₇ since it was merged into e₁) opened from the small e icons next to cell headings. Each is a navigation cell of related topics.
+- `theme.js` — light/dark toggle, remembered across pages (shared).
 - `styles.css` — layout, colors, responsive behavior, and hover definitions (shared).
 - `script.js` — topic search and mobile navigation (shared).
 
