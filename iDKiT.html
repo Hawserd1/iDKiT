@@ -30,6 +30,7 @@
 
     <main id="main-content">
       <section class="docs-hero" id="overview">
+        <img class="hero-logo" src="images/wikipedia-logo.png" alt="" aria-hidden="true" width="120" height="120" onerror="this.remove()">
         <div class="hero-content">
           <h1>iDKiT</h1>
           <p>I don't know IT</p>
@@ -325,31 +326,5 @@
           <a class="back-top" href="#top">Back to top ↑</a>
         </footer>
       </main>
-  
-    <script>
-      (() => {
-        const languagePicker = document.getElementById("site-language");
-        if (!languagePicker) return;
-        const languages = {"Afrikaans":"af","Albanian":"sq","Amharic":"am","Arabic":"ar","Armenian":"hy","Assamese":"as","Aymara":"ay","Azerbaijani":"az","Bambara":"bm","Basque":"eu","Belarusian":"be","Bengali":"bn","Bhojpuri":"bho","Bosnian":"bs","Bulgarian":"bg","Catalan":"ca","Cebuano":"ceb","Chichewa":"ny","Chinese (Simplified)":"zh-CN","Chinese (Traditional)":"zh-TW","Corsican":"co","Croatian":"hr","Czech":"cs","Danish":"da","Dhivehi":"dv","Dogri":"doi","Dutch":"nl","English":"en","Esperanto":"eo","Estonian":"et","Ewe":"ee","Filipino":"tl","Finnish":"fi","French":"fr","Frisian":"fy","Galician":"gl","Georgian":"ka","German":"de","Greek":"el","Guarani":"gn","Gujarati":"gu","Haitian Creole":"ht","Hausa":"ha","Hawaiian":"haw","Hebrew":"iw","Hindi":"hi","Hmong":"hmn","Hungarian":"hu","Icelandic":"is","Igbo":"ig","Ilocano":"ilo","Indonesian":"id","Irish":"ga","Italian":"it","Japanese":"ja","Javanese":"jw","Kannada":"kn","Kazakh":"kk","Khmer":"km","Kinyarwanda":"rw","Konkani":"gom","Korean":"ko","Krio":"kri","Kurdish (Kurmanji)":"ku","Kurdish (Sorani)":"ckb","Kyrgyz":"ky","Lao":"lo","Latin":"la","Latvian":"lv","Lingala":"ln","Lithuanian":"lt","Luganda":"lg","Luxembourgish":"lb","Macedonian":"mk","Maithili":"mai","Malagasy":"mg","Malay":"ms","Malayalam":"ml","Maltese":"mt","Maori":"mi","Marathi":"mr","Meiteilon (Manipuri)":"mni-Mtei","Mizo":"lus","Mongolian":"mn","Myanmar (Burmese)":"my","Nepali":"ne","Norwegian":"no","Odia (Oriya)":"or","Oromo":"om","Pashto":"ps","Persian":"fa","Polish":"pl","Portuguese":"pt","Punjabi":"pa","Quechua":"qu","Romanian":"ro","Russian":"ru","Samoan":"sm","Sanskrit":"sa","Scots Gaelic":"gd","Sepedi":"nso","Serbian":"sr","Sesotho":"st","Shona":"sn","Sindhi":"sd","Sinhala":"si","Slovak":"sk","Slovenian":"sl","Somali":"so","Spanish":"es","Sundanese":"su","Swahili":"sw","Swedish":"sv","Tajik":"tg","Tamil":"ta","Tatar":"tt","Telugu":"te","Thai":"th","Tigrinya":"ti","Tsonga":"ts","Turkish":"tr","Turkmen":"tk","Twi":"ak","Ukrainian":"uk","Urdu":"ur","Uyghur":"ug","Uzbek":"uz","Vietnamese":"vi","Welsh":"cy","Xhosa":"xh","Yiddish":"yi","Yoruba":"yo","Zulu":"zu"};
-        const translate = () => {
-          const targetLanguage = languages[languagePicker.value.trim()];
-          if (!targetLanguage) return;
-          if (targetLanguage === "en") {
-            window.location.href = window.location.href;
-            return;
-          }
-          const translateUrl = new URL("https://translate.google.com/translate");
-          translateUrl.searchParams.set("sl", "auto");
-          translateUrl.searchParams.set("tl", targetLanguage);
-          translateUrl.searchParams.set("u", window.location.href);
-          window.location.href = translateUrl.toString();
-        };
-        languagePicker.addEventListener("change", translate);
-        languagePicker.addEventListener("keydown", event => {
-          if (event.key === "Enter") { event.preventDefault(); translate(); }
-        });
-      })();
-    </script>
-
   </body>
 </html>
