@@ -14,6 +14,37 @@ primaryNav?.addEventListener("click", (event) => {
   }
 });
 
+// Extension pages: each cell's <h3> becomes a button that collapses/expands the cell's topics
+for (const cell of document.querySelectorAll(".ext-cell")) {
+  const heading = cell.querySelector("h3");
+  const groups = Array.from(cell.querySelectorAll(".nav-group"));
+  if (!heading || groups.length === 0) continue;
+
+  const body = document.createElement("div");
+  body.className = "ext-body";
+  body.id = `${cell.id || "ext"}-body`;
+  groups[0].before(body);
+  body.append(...groups);
+
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "ext-toggle";
+  button.setAttribute("aria-expanded", "false");
+  cell.classList.add("is-collapsed"); // closed by default
+  button.setAttribute("aria-controls", body.id);
+  button.append(heading.textContent.trim());
+  const chevron = document.createElement("span");
+  chevron.className = "ext-chevron";
+  chevron.setAttribute("aria-hidden", "true");
+  button.append(chevron);
+  heading.replaceChildren(button);
+
+  button.addEventListener("click", () => {
+    const collapsed = cell.classList.toggle("is-collapsed");
+    button.setAttribute("aria-expanded", String(!collapsed));
+  });
+}
+
 const topicSearch = document.querySelector("#topic-search");
 const topicLinks = Array.from(document.querySelectorAll(".topic-link"));
 const searchEmpty = document.querySelector("#search-empty");
@@ -37,8 +68,18 @@ function filterTopics() {
     group.hidden = !group.querySelector("li:not([hidden]) .topic-link");
   }
 
+  // Extension pages: each .nav-group (a titled block of centered links) is searched as a whole
+  for (const group of document.querySelectorAll(".nav-group")) {
+    const groupText = `${group.textContent} ${group.dataset.search ?? ""}`.toLocaleLowerCase();
+    const isMatch = groupText.includes(query);
+    group.hidden = !isMatch;
+    if (isMatch) visibleCount++;
+  }
+
   for (const cell of document.querySelectorAll(".field-cell")) {
-    cell.hidden = !cell.querySelector("li:not([hidden]) .topic-link");
+    cell.hidden = !cell.querySelector("li:not([hidden]) .topic-link, .nav-group:not([hidden])");
+    // while searching, collapsed extension cells open so their matches are visible
+    cell.classList.toggle("search-open", query !== "");
   }
 
   if (searchEmpty) searchEmpty.hidden = visibleCount > 0;
@@ -62,28 +103,3 @@ document.addEventListener("keydown", (event) => {
     topicSearch.blur();
   }
 });
-const contactForm = document.querySelector(".contact-form");
-
-contactForm?.addEventListener("submit", (event) => {
-  event.preventDefault();
-
-  const submitBtn = contactForm.querySelector("button[type='submit']");
-  const nameInput = contactForm.querySelector("#name");
-  const senderName = nameInput?.value.trim() || "there";
-
-  if (submitBtn) {
-    const originalText = submitBtn.textContent;
-    submitBtn.textContent = `Thanks, ${senderName}! Message received.`;
-    submitBtn.disabled = true;
-
-    setTimeout(() => {
-      contactForm.reset();
-      submitBtn.textContent = originalText;
-      submitBtn.disabled = false;
-    }, 3500);
-  }
-});
-
-console.log(
-  "%c HI THERE! %c Thanks for inspecting the code. Built from scratch with semantic HTML, CSS, and vanilla JS.",
-);

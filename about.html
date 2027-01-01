@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f1e7">
+    <meta name="description" content="About iDK: a collection of linked documents gathered from across the web, mostly Wikipedia, organized so they are easy to browse and search.">
+    <title>About — iDK</title>
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body class="about-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header" id="top">
+      <a class="brand" href="index.html" aria-label="iDK home">iDK</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Toggle navigation</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html">All docs</a>
+        <a href="about.html" aria-current="page">About</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="docs-hero" id="overview">
+        <div class="hero-content">
+          <h1>About</h1>
+          <p>What iDK is, where its documents come from, and how to use it</p>
+        </div>
+      </section>
+
+      <section class="all-docs about-body" aria-labelledby="what-heading">
+        <h2 id="what-heading">What iDK is</h2>
+        <p><strong>iDK</strong> stands for <em>I don't know</em>. It is a collection of documents that I found on the web and organized in one place, so that a field you know nothing about has a clear way in. It is not a personal learning journal or a set of study notes. Nothing here is original research: each doc is a map that points to pages written by other people.</p>
+        <p>Every doc is a table of cells. Each cell is a subfield, and each topic in a cell links straight to its source, mostly <a href="https://en.wikipedia.org/" target="_blank" rel="noreferrer">Wikipedia</a> articles and outlines. Hover over or focus a topic to read a short description before you click.</p>
+
+        <h2>The docs</h2>
+        <div class="field-grid about-grid">
+          <article class="field-cell">
+            <h3><a href="iDKiT.html">iDKiT</a></h3>
+            <p>I don't know <strong>information technology</strong>. Computer science from mathematical foundations to algorithms, AI, systems, and software engineering. Follows Wikipedia's <a href="https://en.wikipedia.org/wiki/Outline_of_computer_science" target="_blank" rel="noreferrer">Outline of computer science</a>.</p>
+          </article>
+          <article class="field-cell">
+            <h3><a href="iDKM.html">iDKM</a></h3>
+            <p>I don't know <strong>mathematics</strong>. A compact route through arithmetic, algebra, calculus, probability, and proof.</p>
+          </article>
+          <article class="field-cell">
+            <h3><a href="iDKmL.html">iDKmL</a></h3>
+            <p>I don't know <strong>mathematics and logic</strong>. Follows the 45 pages of Wikipedia's <a href="https://en.wikipedia.org/wiki/Category:Outlines_of_mathematics_and_logic" target="_blank" rel="noreferrer">Outlines of mathematics and logic</a>, grouped by subject.</p>
+          </article>
+                    <article class="field-cell">
+            <h3><a href="iDKl.html">iDKl</a></h3>
+            <p>I don't know <strong>linguistics</strong>. Sounds, words, sentences, meaning, and language in society. Follows Wikipedia's <a href="https://en.wikipedia.org/wiki/Outline_of_linguistics" target="_blank" rel="noreferrer">Outline of linguistics</a>.</p>
+          </article>
+        </div>
+
+        <h2>Extensions</h2>
+        <p>Some cells in iDKiT carry a small <span class="about-chip">e<sub>N</sub></span> icon. It opens an <strong>extension</strong>: a companion page of navigation boxes that goes deeper into that topic, built from the navigation boxes and outlines on Wikipedia. One extension can belong to several cells. On an extension page, click a cell's title to open or close it; cells start closed. The <span class="about-chip">i</span> icon links to the source outline of a cell.</p>
+
+        <h2>Using the site</h2>
+        <ul>
+          <li><strong>Search:</strong> type in the search box on the page, or press <kbd class="about-kbd">/</kbd>. Cells with no match are hidden.</li>
+          <li><strong>Descriptions:</strong> hover over or focus a topic for a short description.</li>
+          <li><strong>Theme:</strong> use the ☾ button in the header to switch between light and dark. Your choice is remembered in your browser.</li>
+          <li><strong>Links:</strong> topic links open the source page in a new tab.</li>
+        </ul>
+
+        <h2>Sources and accuracy</h2>
+        <p>The content is gathered from public pages, chiefly Wikipedia. The short descriptions are summaries and may be incomplete, simplified, or out of date, and a link may occasionally point to a page that has since moved or been renamed. Treat iDK as a starting point and check anything that matters against the linked source. The linked pages remain the work of their authors and keep their own licenses. Wikipedia text is available under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA</a>.</p>
+        <p>Wikipedia and the Wikipedia logo are trademarks of the Wikimedia Foundation. iDK is an independent project and is not affiliated with or endorsed by Wikipedia or the Wikimedia Foundation.</p>
+
+        <h2>AI use</h2>
+        <p>This site was prepared with assistance from two AI models: Claude (by Anthropic) and Copilot (using the Copilot SDK in VS Code). AI helped organize the documents, write the short descriptions, and build the pages, so mistakes are possible. Verify important details with the linked sources.</p>
+
+        <p><a href="index.html">← Back to all docs</a></p>
+      </section>
+
+      <footer class="site-footer">
+        <a class="footer-brand" href="index.html">iDK</a>
+        <p>Keep asking questions. Keep following links.</p>
+        <p class="ai-disclaimer"><strong>AI-use disclaimer</strong> — This site was prepared with assistance from two AI models: Claude (by Anthropic) and Copilot (using the Copilot SDK in VS Code). Content may be incomplete or inaccurate; verify important details with the linked sources.</p>
+        <a class="back-top" href="#top">Back to top ↑</a>
+      </footer>
+    </main>
+  </body>
+</html>
