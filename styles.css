@@ -256,3 +256,16 @@ main { min-width: 0; }
 /* The hero clips its oversized logos. overflow:hidden still lets the browser scroll the hero itself
    when the search box gets focus (the box then jumps up under the header); overflow:clip cannot be scrolled. */
 .docs-hero { overflow: clip; }
+
+/* ---- Recommended sites (index.html) ---- */
+.recommended { max-width: 1248px; margin: 0 auto; padding: 0 24px 58px; }
+.recommended > h2 { margin: 0 0 23px; font-size: 27px; font-weight: 600; letter-spacing: -.035em; }
+.site-card { min-width: 0; padding: 22px 23px 24px; background: var(--cell-bg); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.site-card h3 { margin: 0; font-size: 16px; font-weight: 700; letter-spacing: -.015em; }
+.site-card h3 a { color: var(--link); text-decoration: none; text-underline-offset: 3px; }
+.site-card h3 a:hover, .site-card h3 a:focus-visible { color: var(--link-hover); text-decoration: underline; }
+.site-card p { margin: 0; color: var(--text-soft); font-size: 14px; line-height: 1.6; }
+.site-head { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.site-logo { flex: 0 0 auto; width: 32px; height: 32px; object-fit: contain; border-radius: 6px; background: #fff; padding: 3px; border: 1px solid var(--line); }
+.site-card .site-domain { margin: 0; color: var(--muted); font-size: 12px; }
+@media (max-width: 700px) { .recommended { padding: 0 20px 38px; } .recommended > h2 { margin-bottom: 17px; font-size: 24px; } .site-card { padding: 19px 17px 20px; } }
