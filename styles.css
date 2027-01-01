@@ -250,10 +250,6 @@ main { min-width: 0; }
 .primary-nav a[aria-current="page"] { color: var(--yellow); }
 .about-page .theme-toggle { margin-left: auto; }
 
-/* ---- arXiv logo in the hero (hotlinked, like the Wikipedia one). Large and partly cropped by the hero's overflow:hidden. ---- */
-.docs-hero::after { position: absolute; z-index: -1; top: -90px; left: max(-170px, calc((100% - 1450px) / 2)); width: min(620px, 62vw); height: min(380px, 38vw); background: url("https://brandlogos.sgp1.digitaloceanspaces.com/svg/simple-icons/arxiv.svg") center / contain no-repeat; content: ""; opacity: .105; pointer-events: none; }
-@media (max-width: 700px) { .docs-hero::after { top: -30px; left: -90px; width: 340px; height: 200px; opacity: .085; } }
-
 /* Keep the page from collapsing while filtering, so the scroll position (and the search box) stays put */
 .all-docs { min-height: 100vh; }
 
