@@ -90,7 +90,17 @@ function filterTopics() {
   }
 }
 
-topicSearch?.addEventListener("input", filterTopics);
+topicSearch?.addEventListener("input", () => {
+  filterTopics();
+  // Filtering shortens the page, which can leave the search box scrolled under the sticky header.
+  // Keep it just below the header while the person types.
+  const box = document.querySelector(".hero-search");
+  const header = document.querySelector(".site-header");
+  if (!box || !header) return;
+  const limit = header.getBoundingClientRect().bottom + 12;
+  const top = box.getBoundingClientRect().top;
+  if (top < limit) window.scrollBy({ top: top - limit, behavior: "instant" });
+});
 
 document.addEventListener("keydown", (event) => {
   if (event.key === "/" && !(event.target instanceof HTMLInputElement) && !(event.target instanceof HTMLTextAreaElement)) {
